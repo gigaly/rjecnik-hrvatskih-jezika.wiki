@@ -1,1 +1,4 @@
-Welcome to the HR.Txt wiki!
+Rječnik hrvatskih jezika je zajedničko ime za nekoliko projekata:
+* HR.Txt
+* EH.Txt
+* EN.Txt
