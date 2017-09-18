@@ -1,0 +1,6 @@
+Rječnik hrvatskih jezika je zajedničko ime za nekoliko projekata:
+* HR.Txt
+* EH.Txt
+* EN.Txt
+
+U rujnu 2017. započeo sam pripremu [[EH KnjigeEH Knjiga]]. Radi se o programu za MS Access pisanom u jeziku Visual Basic for Applications. Pri tome bih želio pokazati kako i ovakav kod može biti otvoren i svima dostupan. Moram pripremiti još neke detalje kako bi kod bio maksimalno otvoren i kako bi se mogao bez problema prenijeti na druge platforme. Zbog toga nastojim što manje koristiti neke Accessove specifičnosti već mi je želja da kod bude što je moguće lakše prenosiv
